@@ -1,0 +1,19 @@
+{
+  "run_id": "muril_lora",
+  "display_name": "MuRIL + LoRA (Distilled Student)",
+  "hf_model": "google/muril-base-cased",
+  "use_lora": true,
+  "device": "cpu",
+  "n_train": 240,
+  "n_val": 60,
+  "epochs": 1,
+  "max_length": 64,
+  "aspect_macro_f1": 0.3279,
+  "hinglish_aspect_f1": 0.3652,
+  "english_aspect_f1": 0.3069,
+  "trainable_params": 301064,
+  "total_params": 237562376,
+  "trainable_pct": 0.13,
+  "train_seconds": 55.74,
+  "inference_ms_per_review": 66.19
+}

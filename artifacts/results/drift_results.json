@@ -1,0 +1,57 @@
+{
+  "periods": [
+    "P1 (2018-11 to 2024-09)",
+    "P2 (2024-09 to 2026-01)",
+    "P3 (2026-01 to 2026-06)",
+    "P4 (2026-06 to 2026-08)",
+    "P5 (2026-08 to 2026-10)"
+  ],
+  "timeline": [
+    {
+      "period": "P2 (2024-09 to 2026-01)",
+      "period_num": 2,
+      "n_test": 6303,
+      "static_aspect_f1": 0.9406,
+      "retrain_aspect_f1": 0.9406,
+      "augmented_aspect_f1": 0.943,
+      "static_sentiment_f1": 0.5614,
+      "retrain_sentiment_f1": 0.5614,
+      "augmented_sentiment_f1": 0.5606
+    },
+    {
+      "period": "P3 (2026-01 to 2026-06)",
+      "period_num": 3,
+      "n_test": 6303,
+      "static_aspect_f1": 0.9374,
+      "retrain_aspect_f1": 0.9416,
+      "augmented_aspect_f1": 0.9636,
+      "static_sentiment_f1": 0.5687,
+      "retrain_sentiment_f1": 0.5574,
+      "augmented_sentiment_f1": 0.5744
+    },
+    {
+      "period": "P4 (2026-06 to 2026-08)",
+      "period_num": 4,
+      "n_test": 6303,
+      "static_aspect_f1": 0.9401,
+      "retrain_aspect_f1": 0.9462,
+      "augmented_aspect_f1": 0.9642,
+      "static_sentiment_f1": 0.575,
+      "retrain_sentiment_f1": 0.5769,
+      "augmented_sentiment_f1": 0.5865
+    },
+    {
+      "period": "P5 (2026-08 to 2026-10)",
+      "period_num": 5,
+      "n_test": 6304,
+      "static_aspect_f1": 0.9455,
+      "retrain_aspect_f1": 0.9517,
+      "augmented_aspect_f1": 0.9687,
+      "static_sentiment_f1": 0.5926,
+      "retrain_sentiment_f1": 0.6044,
+      "augmented_sentiment_f1": 0.6117
+    }
+  ],
+  "static_decay_p2_to_last": -0.0049,
+  "augmentation_gain_at_last": 0.0232
+}

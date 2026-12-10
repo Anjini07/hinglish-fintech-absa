@@ -1,0 +1,19 @@
+{
+  "run_id": "mbert",
+  "display_name": "mBERT (Multilingual BERT)",
+  "hf_model": "bert-base-multilingual-cased",
+  "use_lora": false,
+  "device": "cpu",
+  "n_train": 240,
+  "n_val": 60,
+  "epochs": 1,
+  "max_length": 64,
+  "aspect_macro_f1": 0.1866,
+  "hinglish_aspect_f1": 0.1988,
+  "english_aspect_f1": 0.1731,
+  "trainable_params": 177859592,
+  "total_params": 177859592,
+  "trainable_pct": 100.0,
+  "train_seconds": 102.37,
+  "inference_ms_per_review": 57.5
+}

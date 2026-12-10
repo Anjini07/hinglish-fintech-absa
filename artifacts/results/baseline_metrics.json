@@ -1,0 +1,54 @@
+{
+  "overall": {
+    "n_reviews": 6250,
+    "aspect_macro_f1": 0.978,
+    "aspect_ci95": [
+      0.9754,
+      0.9802
+    ],
+    "sentiment_macro_f1": 0.5904,
+    "sentiment_ci95": [
+      0.5804,
+      0.5981
+    ]
+  },
+  "hinglish_only": {
+    "n_reviews": 1121,
+    "aspect_macro_f1": 0.9729,
+    "aspect_ci95": [
+      0.9648,
+      0.9796
+    ],
+    "sentiment_macro_f1": 0.5299,
+    "sentiment_ci95": [
+      0.5024,
+      0.5604
+    ]
+  },
+  "english_only": {
+    "n_reviews": 5129,
+    "aspect_macro_f1": 0.975,
+    "aspect_ci95": [
+      0.9707,
+      0.9781
+    ],
+    "sentiment_macro_f1": 0.593,
+    "sentiment_ci95": [
+      0.5819,
+      0.6024
+    ]
+  },
+  "hinglish_spelling_perturbed": {
+    "n_reviews": 1121,
+    "aspect_macro_f1": 0.94,
+    "aspect_ci95": [
+      0.9293,
+      0.9497
+    ],
+    "sentiment_macro_f1": 0.5395,
+    "sentiment_ci95": [
+      0.5171,
+      0.5673
+    ]
+  }
+}
