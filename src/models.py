@@ -220,4 +220,12 @@ class AspectSentimentPipeline:
     @classmethod
     def load(cls, path: Optional[Path] = None) -> "AspectSentimentPipeline":
         model_path = Path(path) if path else (MODELS_DIR / "tfidf_svm_absa.joblib")
-        return joblib.load(model_path)
+        pipe = joblib.load(model_path)
+        # Compatibility patch when loading a model saved with newer scikit-learn
+        # (which removed `multi_class`) into an older scikit-learn runtime.
+        for est in getattr(pipe.aspect_clf, "estimators_", []):
+            if not hasattr(est, "multi_class"):
+                est.multi_class = "auto"
+        if hasattr(pipe, "sent_clf") and not hasattr(pipe.sent_clf, "multi_class"):
+            pipe.sent_clf.multi_class = "auto"
+        return pipe
